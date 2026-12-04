@@ -2,7 +2,8 @@ import axios from 'axios';
 
 // Base API URL falls back to local port 8000 (FastAPI default)
 // const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000/api';
-const API_BASE_URL = 'http://localhost:8000/api';
+// const API_BASE_URL = 'http://localhost:8000/api';
+const API_BASE_URL = 'https://scientific-collaboration-network-team-1.onrender.com/';
 
 export const apiClient = axios.create({
   baseURL: API_BASE_URL,
