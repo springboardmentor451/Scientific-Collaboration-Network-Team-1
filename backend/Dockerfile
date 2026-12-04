@@ -20,4 +20,5 @@ COPY . .
 EXPOSE 8000
 
 # Default to granian, but allow override with SERVER env
-CMD ["sh", "-c", "if [ \"$SERVER\" = \"uvicorn\" ]; then uv run uvicorn app.main:app --host 0.0.0.0 --port 8000; else uv run granian --interface asgi --host 0.0.0.0 --port 8000 app.main:app; fi"]
+# CMD ["sh", "-c", "if [ \"$SERVER\" = \"uvicorn\" ]; then uv run uvicorn app.main:app --host 0.0.0.0 --port 8000; else uv run granian --interface asgi --host 0.0.0.0 --port 8000 app.main:app; fi"]
+CMD uv run granian --interface asgi --host 0.0.0.0 --port $PORT main:app
